@@ -15,7 +15,7 @@
   "date": "2026-12",
   "doi": "10.1016/j.combustflame.2026.115289",
   "key": "Zhu2026HeatRelease",
-  "topic": "diagnostics",
+  "topic": "reconstruction",
   "question": "How can we estimate heat release from a small set of laser measurements?",
   "summary": "Temperature and major species can reveal where an ammonia flame releases heat. As the hydrogen fraction rises, those measurements alone become less reliable. This study tests how much an OH constraint helps and how measurement errors affect the reconstructed heat release rate (HRR).",
   "finding": "Across the counterflow flames studied, constraining OH improved the reconstruction, particularly for hydrogen-rich mixtures. The uncertainty analysis identifies two practical limits in ammonia flames. Small absolute errors in dilute NH3 can dominate the result, and a slight offset between the OH and major species profiles can move or distort a heat release peak.",

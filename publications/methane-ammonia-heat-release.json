@@ -15,7 +15,7 @@
   "online": "2026-08-25",
   "doi": "10.1016/j.fuel.2026.141019",
   "key": "Zhu2027Methane",
-  "topic": "diagnostics",
+  "topic": "reconstruction",
   "question": "Can a surrogate match both the shape and the magnitude of heat release?",
   "summary": "In premixed methane–ammonia flames, a reconstructed heat release rate can have the right shape and still peak at the wrong position. This study tests a quasi-steady-state reconstruction across 99 atmospheric-pressure conditions, comparing profiles, peak values and integrated heat release.",
   "finding": "Adding OH to the temperature and major species inputs brought the mean normalized profile error down to 0.71%. The mean absolute peak error was 2.99%. A separate noise analysis showed how uncertainty in OH can amplify errors in peak heat release.",

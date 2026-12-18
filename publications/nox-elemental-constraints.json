@@ -14,7 +14,7 @@
   "online": "2026-03-06",
   "doi": "10.1016/j.fuel.2026.139005",
   "key": "Zhu2026NOx",
-  "topic": "diagnostics",
+  "topic": "reconstruction",
   "question": "Why is nitric oxide harder to reconstruct than a fast radical?",
   "summary": "Slow nitrogen chemistry retains information about a flame’s history. The study compares two ways to infer unmeasured species in ammonia–hydrogen flames. One assumes that fast reactions have reached a local steady state. The other finds a constrained equilibrium that respects elemental balances.",
   "finding": "In simulated counterflow flames and partially stirred reactors, elemental constraints improved estimates of NO and NO2. The kinetic approach performed well for fast radicals such as H and O. These results guide the choice of reconstruction method for a given chemical target.",

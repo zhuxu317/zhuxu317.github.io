@@ -13,7 +13,7 @@
   "online": "2026-05-08",
   "doi": "10.1080/00102202.2026.2664564",
   "key": "Lu2026Information",
-  "topic": "diagnostics",
+  "topic": "reconstruction",
   "question": "How much of a gas sample’s original composition survives sampling?",
   "summary": "Chemical reactions may continue inside a sampling probe. This study asks which features of the original mixture can still be inferred from the later measurement. A Bayesian analysis follows how quickly the signal of an initial perturbation disappears.",
   "finding": "Fast reactions can erase sensitivity to some initial concentrations. Examples from hydrogen ignition and a diffusion flame show how this loss of information limits inference and why correlations among measured species matter.",

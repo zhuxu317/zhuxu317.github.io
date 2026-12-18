@@ -31,7 +31,7 @@ def load_json(path):
 
 profile = load_json(root/'profile.json')
 GS, ORCID, RG = (profile[k] for k in ['scholar','orcid','researchgate'])
-topicnames = dict(diagnostics='Flame diagnostics', flows='Reacting flows', ai='AI for CFD', turbine='Turbine flows')
+topicnames = dict(reconstruction='Chemical state reconstruction', flows='Reacting flows', ai='AI for CFD', turbine='Turbine flows')
 featured = 'heat-release-rate-surrogates'
 papers = []
 keys, identifiers = set(), set()
@@ -133,7 +133,7 @@ def venue(p,short=False):
     issue=p['vol']+('('+p['num']+')' if p['num'] else '')
     return v+(' '+issue if issue else '')+(', '+p['page'] if p['page'] else '')+' ('+str(p['year'])+')'
 def person():
-    return {'@type':'Person','@id':BASE+'#researcher','url':BASE,'image':BASE+'assets/xu-zhu.jpg','name':'Xu Zhu','givenName':'Xu','familyName':'Zhu','alternateName':'朱旭','sameAs':[GS,ORCID,RG],'affiliation':{'@type':'Organization','name':profile['institute'],'parentOrganization':{'@type':'CollegeOrUniversity','name':profile['university']}},'knowsAbout':['Combustion diagnostics','Chemical state reconstruction','Turbine flow reconstruction','AI for computational fluid dynamics']}
+    return {'@type':'Person','@id':BASE+'#researcher','url':BASE,'image':BASE+'assets/xu-zhu.jpg','name':'Xu Zhu','givenName':'Xu','familyName':'Zhu','alternateName':'朱旭','sameAs':[GS,ORCID,RG],'affiliation':{'@type':'Organization','name':profile['institute'],'parentOrganization':{'@type':'CollegeOrUniversity','name':profile['university']}},'knowsAbout':profile['research_topics']}
 issns={'Proceedings of the Combustion Institute':'1540-7489','Combustion and Flame':'0010-2180','Fuel':'0016-2361','Physics of Fluids':'1070-6631','Theoretical and Applied Mechanics Letters':'2095-0349','Journal of Engineering for Gas Turbines and Power':'0742-4795','Combustion Science and Technology':'0010-2202'}
 def schema(p):
     obj={'@context':'https://schema.org','@type':'ScholarlyArticle','name':p['title'],'headline':p['title'],'author':[person() if a=='Xu Zhu' else {'@type':'Person','name':a,'givenName':a.rsplit(' ',1)[0],'familyName':a.rsplit(' ',1)[1]} for a in p['authors']],'datePublished':p['date'] or str(p['year']),'inLanguage':p['lang'],'identifier':{'@type':'PropertyValue','propertyID':'DOI','value':p['doi']},'sameAs':['https://doi.org/'+p['doi']],'description':p['summary'],'abstract':p['summary']+' '+p['finding'],'genre':p['kind']}
@@ -158,7 +158,7 @@ def jsonld(obj):
 
 def meta(p=None,stand=False):
     if not p:
-        title='Xu Zhu 朱旭 | Combustion diagnostics and computational fluid dynamics'
+        title=profile['title']
         desc=profile['description']
         obj={'@context':'https://schema.org','@type':'ProfilePage','mainEntity':person()}
         tags=[('author','Xu Zhu')]

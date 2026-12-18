@@ -15,7 +15,7 @@
   "online": "2026-07-20",
   "doi": "10.1016/j.proci.2026.106220",
   "key": "Zhu2026NH2",
-  "topic": "diagnostics",
+  "topic": "reconstruction",
   "question": "Can major species and OH recover NH2 in a turbulent jet flame?",
   "summary": "Simultaneous Raman, Rayleigh and OH fluorescence measurements constrain a quasi-steady-state estimate of NH2 in three partially premixed ammonia–hydrogen jet flames. The Reynolds numbers range from 24,000 to 36,000.",
   "finding": "The reconstructed NH2 distributions reproduce the main features of the measured means, variances and probability densities. The paper also examines how measurement uncertainty and clipping of noisy inputs affect the results.",

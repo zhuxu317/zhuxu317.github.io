@@ -2,12 +2,17 @@
   "institute": "Institute for Aero Engine",
   "university": "Tsinghua University",
   "affiliation_url": "https://www.ae.tsinghua.edu.cn/en/About/Introduction.htm",
-  "bio": "I study combustion diagnostics and computational fluid dynamics (CFD). I use laser measurements and chemical kinetics to estimate [heat release in ammonia and hydrogen flames] and reconstruct species concentrations that are difficult to measure. I also study turbine flows and develop AI tools for OpenFOAM.",
-  "description": "Xu Zhu at Tsinghua University studies combustion diagnostics, heat release and chemical state reconstruction in ammonia and hydrogen flames, turbine flows and AI for CFD.",
+  "bio": "I develop algorithms for combustion and computational fluid dynamics (CFD). I combine chemical kinetics with limited measurements to infer species concentrations and estimate [heat release rates in ammonia and hydrogen flames]. I also work on turbine flow reconstruction and AI tools for OpenFOAM.",
+  "description": "Xu Zhu at Tsinghua University develops algorithms for chemical state reconstruction, heat release estimation and turbine flow reconstruction, and AI tools for CFD.",
   "scholar": "https://scholar.google.com/citations?user=dItyQkQAAAAJ&hl=en",
   "orcid": "https://orcid.org/0009-0003-1085-574X",
   "researchgate": "https://www.researchgate.net/profile/Xu-Zhu-50",
   "tools": [
+    {
+      "name": "QSSARecon",
+      "url": "https://github.com/zhuxu317/QSSARecon",
+      "text": "uses Cantera to reconstruct NH2 in an NH3/H2 flame with and without an OH constraint."
+    },
     {
       "name": "OpenFOAM Workbench",
       "url": "https://openfoam-workbench-install.dualmidge1.chatgpt.site/",
@@ -18,5 +23,12 @@
       "url": "https://github.com/Terry-cyx/MetaOpenFOAM",
       "text": "uses language model agents to run OpenFOAM simulations from natural language prompts."
     }
+  ],
+  "title": "Xu Zhu 朱旭 | Algorithms for combustion and computational fluid dynamics",
+  "research_topics": [
+    "Chemical state reconstruction",
+    "Heat release rate estimation",
+    "Turbine flow reconstruction",
+    "AI for computational fluid dynamics"
   ]
 }
