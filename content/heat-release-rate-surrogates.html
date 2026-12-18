@@ -1,0 +1,26 @@
+<section class="explain" id="method">
+<h2>How does the reconstruction work?</h2>
+<p>Raman and Rayleigh scattering provide temperature and major species concentrations. In the ammonia–hydrogen mixtures the five species are NH3, H2, O2, H2O and N2. Laser-induced fluorescence (LIF) can add an independent measurement of the hydroxyl radical, OH.</p>
+<p>At each position, the calculation holds temperature and the input species fixed. It lets the remaining species react until their concentrations settle to a local steady state. This is the quasi-steady-state assumption (QSSA). The chemical source terms and formation enthalpies then give an absolute heat release rate in J kg⁻¹ s⁻¹.</p>
+<p>Our <a href="@qssa-flame-markers">2025 study</a> introduced this reconstruction for non-premixed flames at 5 bar and showed the benefit of OH. The 2026 paper expands the range of flames and asks how accurately each input needs to be measured.</p>
+</section>
+<section class="explain" id="conditions">
+<h2>Which flames were tested?</h2>
+<p>We compared five detailed chemical mechanisms and tested the reconstruction in one-dimensional counterflow flames, including pure hydrogen. The calculations cover both premixed and non-premixed conditions.</p>
+<dl class="cases">
+<div><dt>Premixed</dt><dd>Equivalence ratios from 0.8 to 1.2, pressures of 1, 5 and 10 atm, and hydrogen fractions from 0 to 100% of the NH3/H2 fuel blend.</dd></div>
+<div><dt>Non-premixed</dt><dd>Variable nitrogen dilution and hydrogen blending, with strain rates from 40 to 150 s⁻¹.</dd></div>
+<div><dt>Experimental inputs</dt><dd>Three premixed and five non-premixed counterflow cases supplied measured temperatures and major species. Simulated OH profiles served as a proxy because the experiments did not measure OH.</dd></div>
+</dl>
+</section>
+<section class="explain" id="uncertainty">
+<h2>How sensitive is the result to noise and alignment?</h2>
+<p>Adding OH helps constrain the radical pool as hydrogen chemistry becomes more important. It also changes which errors matter most. In the ammonia cases, small absolute errors in NH3 near its detection limit can overwhelm the gain from adding OH. In the non-premixed test case N_16, resolving both peaks required reducing the NH3 detection limit to about 500 ppm.</p>
+<p>The distinction between calibration and alignment is especially important. Scaling the OH signal changed peak heights while largely preserving their positions. Shifting that same signal relative to the major species could displace a peak or merge two distinct peaks.</p>
+<p>In a separate sensitivity test, varying the temperature by ±2% changed peak HRR by −1.87% to +1.79% with the major species alone, and by −8.26% to +8.79% with OH added. These ranges describe the response to temperature uncertainty. <a href="https://hal.science/hal-05775023">See Figs. 10 and 12 in the author manuscript.</a></p>
+<p>For the investigated alignment test, the analysis suggests keeping the relative displacement below 0.05 mm. That tolerance depends on the flame structure. A different flame or optical setup needs its own assessment.</p>
+</section>
+<section class="explain">
+<h2>What still needs experimental validation?</h2>
+<p>These tests establish requirements for a future measurement with simultaneous, quantitative OH and major species. The study does not demonstrate two- or three-dimensional HRR imaging. A <a href="@nh2-jet-flames">separate jet-flame study</a> used measured OH to reconstruct NH2, a different target.</p>
+</section>

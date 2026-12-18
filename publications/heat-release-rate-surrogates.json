@@ -1,0 +1,40 @@
+{
+  "title": "General heat release rate surrogates for NH3/H2/N2 and H2 flames using Raman/Rayleigh/LIF accessible species",
+  "authors": [
+    "Xu Zhu",
+    "Tianze Yu",
+    "Hua Zhou",
+    "Hao Tang",
+    "Gaetano Magnotti",
+    "Zhuyin Ren"
+  ],
+  "venue": "Combustion and Flame",
+  "year": 2026,
+  "vol": "294",
+  "page": "115289",
+  "date": "2026-12",
+  "doi": "10.1016/j.combustflame.2026.115289",
+  "key": "Zhu2026HeatRelease",
+  "topic": "diagnostics",
+  "question": "How can we estimate heat release from a small set of laser measurements?",
+  "summary": "Temperature and major species can reveal where an ammonia flame releases heat. As the hydrogen fraction rises, those measurements alone become less reliable. This study tests how much an OH constraint helps and how measurement errors affect the reconstructed heat release rate (HRR).",
+  "finding": "Across the counterflow flames studied, constraining OH improved the reconstruction, particularly for hydrogen-rich mixtures. The uncertainty analysis identifies two practical limits in ammonia flames. Small absolute errors in dilute NH3 can dominate the result, and a slight offset between the OH and major species profiles can move or distort a heat release peak.",
+  "related": [
+    "qssa-flame-markers",
+    "nh2-jet-flames",
+    "methane-ammonia-heat-release"
+  ],
+  "links": [
+    [
+      "Author manuscript on HAL",
+      "https://hal.science/hal-05775023"
+    ]
+  ],
+  "terms": "ammonia hydrogen heat release rate HRR QSSA noise Raman Rayleigh OH LIF counterflow CNF",
+  "figure": {
+    "number": "Fig. 13",
+    "caption": "How scaling the OH profile changes the reconstructed heat release rate.",
+    "label": "HAL author manuscript",
+    "source": "https://hal.science/hal-05775023"
+  }
+}

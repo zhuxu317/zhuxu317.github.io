@@ -1,0 +1,36 @@
+{
+  "title": "Reconstructing Turbine Non-Uniform Flow Including Hot Streaks Using Spatially Under-Sampled Measurements",
+  "authors": [
+    "Xu Zhu",
+    "Fangyuan Lou",
+    "Kai Zhou",
+    "Xinqian Zheng"
+  ],
+  "venue": "ASME Turbo Expo 2022: Turbomachinery Technical Conference and Exposition",
+  "year": 2022,
+  "vol": "10B",
+  "page": "V10BT30A033",
+  "date": "2022-06-13",
+  "online": "2022-10-28",
+  "doi": "10.1115/GT2022-83509",
+  "key": "Zhu2022Turbine",
+  "topic": "turbine",
+  "question": "How much of a hot streak survives the trip through a turbine?",
+  "summary": "The study follows the migration of hot streaks through a two-stage high-pressure turbine. It uses a multiwavelet approximation to isolate the hot streak pattern from a small set of exit temperature samples and then estimates the inlet mean and the strength of the nonuniformity.",
+  "finding": "Full-annulus unsteady simulations of the Energy Efficient Engine turbine provide a reference field. Sampling this field at a limited number of locations tests what a sparse set of probes could recover.",
+  "related": [
+    "hpt-inlet-temperature"
+  ],
+  "terms": "ASME Turbo Expo HPT GT2022-83509",
+  "conference_short": "ASME Turbo Expo 2022",
+  "paper_number": "GT2022-83509",
+  "location": "Rotterdam, Netherlands",
+  "schedule": "13–17 June 2022",
+  "figure": {
+    "number": "Fig. 8",
+    "caption": "Instantaneous entropy field at midspan for the baseline hot streak case.",
+    "label": "Original paper",
+    "source": "https://doi.org/10.1115/GT2022-83509",
+    "credit": "Originally published by ASME. Copyright © 2022 by ASME."
+  }
+}

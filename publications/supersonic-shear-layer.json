@@ -1,0 +1,29 @@
+{
+  "title": "Flame properties of auto-ignition assisted supersonic shear layer hydrogen flames",
+  "authors": [
+    "Zhangrui Chen",
+    "Xu Zhu",
+    "Jian Liu",
+    "Qi Zhang",
+    "Pengcheng Feng",
+    "Hua Zhou",
+    "Qili Liu"
+  ],
+  "venue": "Physics of Fluids",
+  "year": 2026,
+  "vol": "38",
+  "num": "9",
+  "page": "095130",
+  "date": "2026-09",
+  "online": "2026-09-10",
+  "doi": "10.1063/5.0343331",
+  "key": "Chen2026Shear",
+  "topic": "flows",
+  "question": "Where does a supersonic hydrogen flame first ignite?",
+  "summary": "Large eddy simulations track how the flame base responds as the incoming air temperature rises from 1050 to 1600 K. In the simulated shear layer, hotter air shortens the lift-off distance and shifts ignition toward leaner mixtures.",
+  "finding": "The study connects local ignition chemistry to shear layer growth and entrainment. Within the kinetic mechanism and combustion model tested, atomic hydrogen had the strongest promoting effect on flame stabilization.",
+  "related": [
+    "differential-diffusion"
+  ],
+  "terms": "LES PaSR H2 autoignition"
+}

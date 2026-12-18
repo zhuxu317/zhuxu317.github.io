@@ -1,0 +1,37 @@
+{
+  "title": "MetaOpenFOAM: an LLM-based multi-agent framework for CFD",
+  "authors": [
+    "Yuxuan Chen",
+    "Xu Zhu",
+    "Hua Zhou",
+    "Zhuyin Ren"
+  ],
+  "venue": "arXiv",
+  "year": 2024,
+  "date": "2024-07-31",
+  "doi": "10.48550/arXiv.2407.21320",
+  "key": "Chen2024MetaOpenFOAM",
+  "topic": "ai",
+  "question": "How can language models turn a flow problem into a working OpenFOAM case?",
+  "summary": "MetaOpenFOAM assigns parts of a simulation task to specialized agents. The agents retrieve relevant OpenFOAM tutorials, prepare the case, run it and use errors from the solver to revise the setup.",
+  "finding": "Eight benchmark problems cover compressible and incompressible flow. The study examines how tutorial retrieval, division of tasks and the randomness of model responses affect successful execution.",
+  "related": [
+    "metaopenfoam-2",
+    "optmetaopenfoam"
+  ],
+  "links": [
+    [
+      "SSRN preprint",
+      "https://doi.org/10.2139/ssrn.4921381"
+    ]
+  ],
+  "terms": "RAG simulation automation",
+  "arxiv": "2407.21320",
+  "code": "https://github.com/Terry-cyx/MetaOpenFOAM",
+  "figure": {
+    "number": "Fig. 3",
+    "caption": "Sample flow fields from cases run by MetaOpenFOAM.",
+    "label": "arXiv 2407.21320",
+    "source": "https://arxiv.org/abs/2407.21320"
+  }
+}

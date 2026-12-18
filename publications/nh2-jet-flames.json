@@ -1,0 +1,40 @@
+{
+  "title": "Reconstructing NH2 in partially premixed NH3/H2/N2–air jet flames from major species and OH",
+  "authors": [
+    "Xu Zhu",
+    "Hua Zhou",
+    "Hao Tang",
+    "Gaetano Magnotti",
+    "Jianyi Jiang",
+    "Zhuyin Ren"
+  ],
+  "venue": "Proceedings of the Combustion Institute",
+  "year": 2026,
+  "vol": "42",
+  "page": "106220",
+  "online": "2026-07-20",
+  "doi": "10.1016/j.proci.2026.106220",
+  "key": "Zhu2026NH2",
+  "topic": "diagnostics",
+  "question": "Can major species and OH recover NH2 in a turbulent jet flame?",
+  "summary": "Simultaneous Raman, Rayleigh and OH fluorescence measurements constrain a quasi-steady-state estimate of NH2 in three partially premixed ammonia–hydrogen jet flames. The Reynolds numbers range from 24,000 to 36,000.",
+  "finding": "The reconstructed NH2 distributions reproduce the main features of the measured means, variances and probability densities. The paper also examines how measurement uncertainty and clipping of noisy inputs affect the results.",
+  "related": [
+    "heat-release-rate-surrogates",
+    "qssa-flame-markers"
+  ],
+  "links": [
+    [
+      "HAL record",
+      "https://hal.science/hal-05716023"
+    ]
+  ],
+  "terms": "QSSA LIF amide PCI",
+  "figure": {
+    "number": "Fig. 4, Flame D",
+    "caption": "Measured and reconstructed Favre-averaged NH2 distributions in Flame D.",
+    "label": "Original paper",
+    "source": "https://doi.org/10.1016/j.proci.2026.106220",
+    "credit": "© 2026 The Combustion Institute. Published by Elsevier Inc."
+  }
+}

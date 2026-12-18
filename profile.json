@@ -1,0 +1,22 @@
+{
+  "institute": "Institute for Aero Engine",
+  "university": "Tsinghua University",
+  "affiliation_url": "https://www.ae.tsinghua.edu.cn/en/About/Introduction.htm",
+  "bio": "I study combustion diagnostics and computational fluid dynamics (CFD). I use laser measurements and chemical kinetics to estimate [heat release in ammonia and hydrogen flames] and reconstruct species concentrations that are difficult to measure. I also study turbine flows and develop AI tools for OpenFOAM.",
+  "description": "Xu Zhu at Tsinghua University studies combustion diagnostics, heat release and chemical state reconstruction in ammonia and hydrogen flames, turbine flows and AI for CFD.",
+  "scholar": "https://scholar.google.com/citations?user=dItyQkQAAAAJ&hl=en",
+  "orcid": "https://orcid.org/0009-0003-1085-574X",
+  "researchgate": "https://www.researchgate.net/profile/Xu-Zhu-50",
+  "tools": [
+    {
+      "name": "OpenFOAM Workbench",
+      "url": "https://openfoam-workbench-install.dualmidge1.chatgpt.site/",
+      "text": "lets you set up cases and inspect meshes and results in a browser. Repository access is required."
+    },
+    {
+      "name": "MetaOpenFOAM",
+      "url": "https://github.com/Terry-cyx/MetaOpenFOAM",
+      "text": "uses language model agents to run OpenFOAM simulations from natural language prompts."
+    }
+  ]
+}

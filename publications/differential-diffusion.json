@@ -1,0 +1,31 @@
+{
+  "title": "Examination of differential diffusion effects in spatially-developing supersonic mixing layer hydrogen flames",
+  "authors": [
+    "Jieli Wei",
+    "Xu Zhu",
+    "Nana Wang"
+  ],
+  "venue": "Combustion and Flame",
+  "year": 2025,
+  "vol": "276",
+  "page": "114138",
+  "date": "2025-06",
+  "online": "2025-04-01",
+  "doi": "10.1016/j.combustflame.2025.114138",
+  "key": "Wei2025Diffusion",
+  "topic": "flows",
+  "question": "Does turbulent mixing erase the effect of differential diffusion?",
+  "summary": "Large eddy simulations compare hydrogen flame bases in laminar, transitional and turbulent regions of a supersonic mixing layer. The study separates the effects of unequal species transport from the sensitivity of ignition chemistry to that transport.",
+  "finding": "Small changes in the concentration of radicals such as H can sharply reduce ignition delay in cooler mixtures. This mechanism helps explain why differential diffusion shortened the lift-off distance even in strongly turbulent cases.",
+  "related": [
+    "supersonic-shear-layer"
+  ],
+  "terms": "LES H2 CNF",
+  "figure": {
+    "number": "Fig. 15",
+    "caption": "Conditional probability distributions for differential diffusion in three mixing layers.",
+    "label": "Original paper",
+    "source": "https://doi.org/10.1016/j.combustflame.2025.114138",
+    "credit": "© 2025 The Combustion Institute. Published by Elsevier Inc."
+  }
+}

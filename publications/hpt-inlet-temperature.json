@@ -1,0 +1,33 @@
+{
+  "title": "Lessons Learned Toward Estimating the High-Pressure Turbine Inlet Temperature Profile Using Measurements Acquired at the High-Pressure Turbine Exit",
+  "authors": [
+    "Xu Zhu",
+    "Kai Zhou",
+    "Xinqian Zheng",
+    "Fangyuan Lou"
+  ],
+  "venue": "Journal of Engineering for Gas Turbines and Power",
+  "year": 2023,
+  "vol": "145",
+  "num": "7",
+  "page": "071011",
+  "date": "2023-07",
+  "online": "2023-05-25",
+  "doi": "10.1115/1.4062285",
+  "key": "Zhu2023HPT",
+  "topic": "turbine",
+  "question": "Can downstream probes recover the temperature profile entering a turbine?",
+  "summary": "Hot streaks from the combustor weaken as they travel through a high-pressure turbine. A multiwavelet approximation extracts the remaining pattern from discrete exit measurements. Its estimated decay then gives a way to infer the upstream temperature profile.",
+  "finding": "The paper examines how differences between individual burners change the estimate. This matters when an assumed repeating inlet pattern no longer describes the actual distribution of hot gas.",
+  "related": [
+    "turbine-hot-streaks"
+  ],
+  "terms": "HPT ASME JEGTP turbine flow reconstruction",
+  "figure": {
+    "number": "Fig. 17(a–b)",
+    "caption": "Measured and reconstructed temperature patterns at the combustor exit.",
+    "label": "Original paper",
+    "source": "https://doi.org/10.1115/1.4062285",
+    "credit": "Originally published by ASME. Copyright © 2023 by ASME."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Large language model-assisted sensitivity analysis and parameter optimization in computational fluid dynamics",
+  "authors": [
+    "Yuxuan Chen",
+    "Long Zhang",
+    "Xu Zhu",
+    "Hua Zhou",
+    "Zhuyin Ren"
+  ],
+  "venue": "Theoretical and Applied Mechanics Letters",
+  "year": 2026,
+  "vol": "16",
+  "num": "5",
+  "page": "100660",
+  "date": "2026-09",
+  "online": "2026-01-24",
+  "doi": "10.1016/j.taml.2026.100660",
+  "key": "Chen2026OptMetaOpenFOAM",
+  "topic": "ai",
+  "question": "Can an OpenFOAM workflow decide which parameters to vary next?",
+  "summary": "OptMetaOpenFOAM connects language model agents to numerical tools for sensitivity analysis and optimization. A natural language request can trigger a sequence of simulations, extraction of quantities of interest and updates to model parameters.",
+  "finding": "The authors test the workflow on eleven CFD tasks, including a hydrogen combustion chamber. The examples cover single-variable optimization and the use of active subspaces to identify influential combinations of inputs.",
+  "related": [
+    "metaopenfoam-2",
+    "metaopenfoam"
+  ],
+  "links": [
+    [
+      "arXiv preprint · 2503.01273",
+      "https://arxiv.org/abs/2503.01273"
+    ]
+  ],
+  "alt": "OptMetaOpenFOAM: Large Language Model Driven Chain of Thought for Sensitivity Analysis and Parameter Optimization based on CFD",
+  "terms": "LLM agents",
+  "code": "https://github.com/Terry-cyx/MetaOpenFOAM",
+  "figure": {
+    "number": "Fig. 1",
+    "caption": "The OptMetaOpenFOAM workflow for sensitivity analysis and parameter optimization.",
+    "label": "arXiv 2503.01273",
+    "source": "https://arxiv.org/abs/2503.01273"
+  }
+}

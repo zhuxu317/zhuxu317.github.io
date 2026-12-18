@@ -1,0 +1,31 @@
+{
+  "title": "MetaOpenFOAM 2.0: Large Language Model Driven Chain of Thought for Automating CFD Simulation and Post-Processing",
+  "authors": [
+    "Yuxuan Chen",
+    "Xu Zhu",
+    "Hua Zhou",
+    "Zhuyin Ren"
+  ],
+  "venue": "arXiv",
+  "year": 2025,
+  "date": "2025-02-01",
+  "doi": "10.48550/arXiv.2502.00498",
+  "key": "Chen2025MetaOpenFOAM2",
+  "topic": "ai",
+  "question": "Can the same request run a simulation and extract the desired result?",
+  "summary": "MetaOpenFOAM 2.0 divides a natural language request into simulation and post-processing steps. Agents check intermediate outputs and revise steps that fail before proceeding to data extraction or visualization.",
+  "finding": "The benchmark combines flow, heat transfer and combustion cases with requests for specific outputs. It tests whether each workflow can produce the requested result as well as execute the solver.",
+  "related": [
+    "metaopenfoam",
+    "optmetaopenfoam"
+  ],
+  "terms": "LLM agents OpenFOAM",
+  "arxiv": "2502.00498",
+  "code": "https://github.com/Terry-cyx/MetaOpenFOAM",
+  "figure": {
+    "number": "Fig. 2",
+    "caption": "How MetaOpenFOAM 2.0 divides a task between simulation and post-processing.",
+    "label": "arXiv 2502.00498",
+    "source": "https://arxiv.org/abs/2502.00498"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Reconstructing unmeasured species and flame markers in NH3/H2/N2 non-premixed flames using the quasi-steady-state assumption",
+  "authors": [
+    "Xu Zhu",
+    "Yiming Lu",
+    "Hua Zhou",
+    "Zhuyin Ren"
+  ],
+  "venue": "Proceedings of the Combustion Institute",
+  "year": 2025,
+  "vol": "41",
+  "page": "105923",
+  "online": "2025-10-16",
+  "doi": "10.1016/j.proci.2025.105923",
+  "key": "Zhu2025QSSA",
+  "topic": "diagnostics",
+  "question": "What can five measured species tell us about the rest of a flame?",
+  "summary": "This study uses a quasi-steady-state assumption (QSSA) to reconstruct unmeasured species in non-premixed counterflow flames at 5 bar. The five major species are NH3, H2, N2, O2 and H2O. The authors vary both hydrogen blending and nitrogen dilution.",
+  "finding": "Fast radicals, mixture fraction and heat release can be inferred from this limited composition data. Adding OH improves the estimates of heat release and the chemical explosive mode. Slower nitrogen chemistry leaves persistent errors in NO.",
+  "related": [
+    "heat-release-rate-surrogates",
+    "nh2-jet-flames",
+    "nox-elemental-constraints"
+  ],
+  "terms": "PCI ammonia hydrogen nitrogen CEM HRR diagnostics Raman Rayleigh",
+  "figure": {
+    "number": "Fig. 5",
+    "caption": "Normalized heat release indicators compared with QSSA reconstructions.",
+    "label": "Original paper",
+    "source": "https://doi.org/10.1016/j.proci.2025.105923",
+    "credit": "© 2025 The Combustion Institute. Published by Elsevier Inc."
+  }
+}

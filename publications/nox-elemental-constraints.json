@@ -1,0 +1,39 @@
+{
+  "title": "Reconstructing NOx and flame markers in NH3/H2/Air flames using elemental constraints and Raman/Rayleigh/LIF accessible species",
+  "authors": [
+    "Xu Zhu",
+    "Yuxuan Chen",
+    "Hua Zhou",
+    "Zhuyin Ren"
+  ],
+  "venue": "Fuel",
+  "year": 2026,
+  "vol": "421",
+  "page": "139005",
+  "date": "2026-10",
+  "online": "2026-03-06",
+  "doi": "10.1016/j.fuel.2026.139005",
+  "key": "Zhu2026NOx",
+  "topic": "diagnostics",
+  "question": "Why is nitric oxide harder to reconstruct than a fast radical?",
+  "summary": "Slow nitrogen chemistry retains information about a flame’s history. The study compares two ways to infer unmeasured species in ammonia–hydrogen flames. One assumes that fast reactions have reached a local steady state. The other finds a constrained equilibrium that respects elemental balances.",
+  "finding": "In simulated counterflow flames and partially stirred reactors, elemental constraints improved estimates of NO and NO2. The kinetic approach performed well for fast radicals such as H and O. These results guide the choice of reconstruction method for a given chemical target.",
+  "related": [
+    "qssa-flame-markers",
+    "heat-release-rate-surrogates"
+  ],
+  "links": [
+    [
+      "SSRN preprint",
+      "https://doi.org/10.2139/ssrn.6041635"
+    ]
+  ],
+  "terms": "ammonia hydrogen QSSA nitrogen oxides CE PaSR",
+  "figure": {
+    "number": "Fig. 9",
+    "caption": "NO, NO2 and heat release profiles reconstructed under five sets of chemical constraints.",
+    "label": "Original paper",
+    "source": "https://doi.org/10.1016/j.fuel.2026.139005",
+    "credit": "© 2026 Elsevier Ltd."
+  }
+}
