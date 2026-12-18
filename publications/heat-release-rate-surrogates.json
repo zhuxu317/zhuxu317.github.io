@@ -31,6 +31,8 @@
     ]
   ],
   "terms": "ammonia hydrogen heat release rate HRR QSSA noise Raman Rayleigh OH LIF counterflow CNF",
+  "code": "https://github.com/zhuxu317/QSSARecon",
+  "code_example": "QSSARecon",
   "figure": {
     "number": "Fig. 13",
     "caption": "How scaling the OH profile changes the reconstructed heat release rate.",

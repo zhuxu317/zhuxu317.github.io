@@ -30,6 +30,8 @@
     ]
   ],
   "terms": "QSSA LIF amide PCI",
+  "code": "https://github.com/zhuxu317/QSSARecon",
+  "code_example": "QSSARecon",
   "figure": {
     "number": "Fig. 4, Flame D",
     "caption": "Measured and reconstructed Favre-averaged NH2 distributions in Flame D.",

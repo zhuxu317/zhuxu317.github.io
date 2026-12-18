@@ -139,6 +139,9 @@ def schema(p):
     obj={'@context':'https://schema.org','@type':'ScholarlyArticle','name':p['title'],'headline':p['title'],'author':[person() if a=='Xu Zhu' else {'@type':'Person','name':a,'givenName':a.rsplit(' ',1)[0],'familyName':a.rsplit(' ',1)[1]} for a in p['authors']],'datePublished':p['date'] or str(p['year']),'inLanguage':p['lang'],'identifier':{'@type':'PropertyValue','propertyID':'DOI','value':p['doi']},'sameAs':['https://doi.org/'+p['doi']],'description':p['summary'],'abstract':p['summary']+' '+p['finding'],'genre':p['kind']}
     if p['pre']:obj['sameAs'].append(p['url'])
     if p is cnf:obj['sameAs'].append(HAL)
+    if p.get('code_example'):
+        obj['mentions'] = {'@type': 'SoftwareSourceCode', 'name': p['code_example'],
+                           'codeRepository': p['code'], 'url': p['code']}
     if p['alt']:obj['alternateName']=p['alt']
     container={'@type':'CreativeWork' if p['pre'] or p['conference'] else 'Periodical','name':p['venue']}
     if p['venue'] in issns:container['issn']=issns[p['venue']]
@@ -228,7 +231,8 @@ def row(p):
     links.append(('BibTeX',url(p)+'#citation'))
     bar=' <span>/</span> '.join(f'<a href="{h(u)}">{n}</a>' for n,u in links)
     note='<p class="highlight">We quantify how OH signals, noise and spatial alignment affect heat release estimates.</p>' if p is cnf else ''
-    return f'''<article class="{classes}" data-topic="{p['topic']}" data-type="{p['kind']}" data-more="{h(' '.join([p['terms'],p['doi'],p['alt'],str(p['year'])]))}">
+    keywords = ' '.join([p['terms'],p['doi'],p['alt'],str(p['year']),p.get('code_example','')]).strip()
+    return f'''<article class="{classes}" data-topic="{p['topic']}" data-type="{p['kind']}" data-more="{h(keywords)}">
 {photo(p,thumb=True)}
 <h3><a href="{url(p)}">{h(p['title'])}</a></h3>
 <div class="pubdata"><p class="authors">{auth(p)}</p><p class="journal">{v}</p>{note}<div class="rowlinks">{bar}</div></div>
@@ -295,6 +299,9 @@ def detail(p,stand=False):
         note=('<p>Original title in Chinese</p><p lang="zh">'+p['alt']+'</p>' if p['lang']=='zh' else '<p>Preprint title</p><p>'+p['alt']+'</p>')
     primary=('View on arXiv' if p['pre'] else 'View at publisher')
     halbtn=f'<a class="plain" href="{HAL}">Open manuscript {ext}</a>' if p is cnf else ''
+    example = ''
+    if p.get('code_example'):
+        example = f'<a class="plain" href="{h(p["code"])}">{h(p["code_example"])} example code {ext}</a>'
     return f'''<{'article' if stand else 'main'} id="{slug if stand else 'paper'}" class="paper wrap" tabindex="-1">
 <a class="back" href="{bk}#publications">← Xu Zhu &nbsp; / &nbsp; All publications</a>
 <div class="mast">
@@ -303,7 +310,7 @@ def detail(p,stand=False):
 <p class="authors">{auth(p)}</p>
 <p class="ref">{venue(p)}</p>
 {f'<p class="when">{online}</p>' if online else ''}
-<div class="actions"><a class="button" href="{p['url']}">{primary} {ext}</a>{halbtn}<a class="plain" href="#{cit}">{icon('book')} Cite this work</a></div>
+<div class="actions"><a class="button" href="{p['url']}">{primary} {ext}</a>{halbtn}{example}<a class="plain" href="#{cit}">{icon('book')} Cite this work</a></div>
 </div>
 <div class="bodycols">
 <div class="reading">
